@@ -28,7 +28,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 
 
-**Open-source emphasis**: This category has a **genuine and active open-source presence**, led by **Frappe HR**—the most active project with ~9,000 GitHub stars, native payroll, accounting integration via ERPNext, and a mobile app . **Horilla HRMS** offers the broadest free module set (nine modules including recruitment, payroll, and performance) on a modern Django stack . **Odoo HR** provides HR inside a full ERP, though payroll and appraisals are Enterprise-only . **OrangeHRM** remains the battle-tested veteran, though its free Starter edition is narrower than competitors . The gap versus SaaS is **managed multi-state payroll filing and compliance liability**—Gusto and Rippling file taxes and remit payments; open-source engines calculate payroll but leave filing to you.
+**Open-source emphasis**: This category has a **genuine and active open-source presence**, led by **Frappe HR**—the most active project with ~9,000 GitHub_Stars, native payroll, accounting integration via ERPNext, and a mobile app . **Horilla HRMS** offers the broadest free module set (nine modules including recruitment, payroll, and performance) on a modern Django stack . **Odoo HR** provides HR inside a full ERP, though payroll and appraisals are Enterprise-only . **OrangeHRM** remains the battle-tested veteran, though its free Starter edition is narrower than competitors . The gap versus SaaS is **managed multi-state payroll filing and compliance liability**—Gusto and Rippling file taxes and remit payments; open-source engines calculate payroll but leave filing to you.
 
 
 
@@ -71,34 +71,34 @@ The global Human Capital Management (HCM) software market is estimated at **$42 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   **HR inside a full ERP**—LGPL-3.0, Python/PostgreSQL. **Community edition includes**: Employees, Recruitment, Time Off, and appraisals. **Critical limitation**: **Payroll and Appraisals are Enterprise-only**—pure Community deployment is limited to records, recruitment, and leave. **Best for**: businesses already running or planning to run Odoo for operations—accepting Enterprise licensing for payroll.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
-  **The most active open-source HR and payroll project**—~9,300+ GitHub stars, GPL-3.0, active commits. **Modules**: employee lifecycle, onboarding, leave and attendance with geolocation check-in, expense claims with multi-level approvals, performance management with goals/KRAs, **native payroll with salary structures and income tax slabs**, and accounting integration via ERPNext. **Mobile app** for leaves, check-ins, and employee profiles. **Pricing**: self-hosted free; **Frappe Cloud from $5/month** for a single site on shared servers. **Best for**: organizations wanting the deepest open-source HR/payroll feature set with ERPNext accounting integration—accepting Frappe Framework operations.
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **The most active open-source HR and payroll project**—~9,300+ GitHub_Stars, GPL-3.0, active commits. **Modules**: employee lifecycle, onboarding, leave and attendance with geolocation check-in, expense claims with multi-level approvals, performance management with goals/KRAs, **native payroll with salary structures and income tax slabs**, and accounting integration via ERPNext. **Mobile app** for leaves, check-ins, and employee profiles. **Pricing**: self-hosted free; **Frappe Cloud from $5/month** for a single site on shared servers. **Best for**: organizations wanting the deepest open-source HR/payroll feature set with ERPNext accounting integration—accepting Frappe Framework operations.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   **Professional open-source time-tracking**—MIT, PHP/Symfony/Twig, ~5,100+ stars. **Coverage**: multi-user timesheets, project/activity tracking, overtime & break rules, and invoicing exports. **Best for**: organizations needing dedicated open-source time & attendance tracking alongside existing HR/payroll.
 
-- **[TimeOff Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+- **[TimeOff Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub_Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
   **Lightweight absence & leave management**—MIT, Node.js/Express. **Coverage**: vacation, sick leave, custom time-off policies, team calendar views, and approval workflows. **Best for**: SMBs wanting a clean, self-hosted leave tracker without full ERP overhead.
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   **Broadest free module set**—LGPL-2.1, Django stack, **nine modules included in every plan**: employees, recruitment, onboarding, attendance, leave, **payroll**, performance, assets, and helpdesk. **Self-hosting**: free forever if you run it, with Docker install. **Managed cloud**: $7/user/month. **Performance**: full appraisal module with goals and KPIs. **Trade-off**: younger project with a smaller community than OrangeHRM or Frappe; verify payroll depth for your country. **Best for**: growing teams wanting broad HR functionality for free on a modern Python stack.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
-  **Battle-tested, globally recognized open-source HR platform**—GPL-2.0, PHP/Symfony/MySQL, ~1,165+ GitHub stars. **Core coverage**: employee records, time tracking, leave administration, and reporting. **Starter edition**: "completely free and open-source HR software" for employee management. **Trade-offs**: free Starter is narrower than Frappe or Horilla; Advanced features are paid. **No SSO/SCIM**—requires reverse-proxy or LDAP integration. **Best for**: small and mid-sized organizations wanting a stable, simple employee database and leave system with a commercial company behind it.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  **Battle-tested, globally recognized open-source HR platform**—GPL-2.0, PHP/Symfony/MySQL, ~1,165+ GitHub_Stars. **Core coverage**: employee records, time tracking, leave administration, and reporting. **Starter edition**: "completely free and open-source HR software" for employee management. **Trade-offs**: free Starter is narrower than Frappe or Horilla; Advanced features are paid. **No SSO/SCIM**—requires reverse-proxy or LDAP integration. **Best for**: small and mid-sized organizations wanting a stable, simple employee database and leave system with a commercial company behind it.
 
-- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   **Lightweight self-hosted HR tool**—Elastic License 2.0 (source-available), PHP/MySQL, ~742 stars. **Coverage**: employee directory, time card attendance, document management, basic payroll. **Licensing caveat**: Elastic License 2.0—source is public, but commercial terms restrict resale and hosted service use. **No SSO/SCIM**. **Best for**: teams fine with a restricted license wanting a straightforward HR tool.
 
-- **[Sentrifugo](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+- **[Sentrifugo](https://github.com/sapplica/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
   **Feature-rich HRMS**—GPL-3.0, PHP/Zend/MySQL, ~544 stars. **Coverage**: appraisal management, candidate background checks, exit interviews, time off, leave policies. **Critical limitation**: **no commits since July 2021**—project is effectively unmaintained. **Best for**: organizations evaluating legacy deployments; **not recommended for new projects**.
 
-- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
+- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub_Stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
   **"CRM reinvented for HR"**—AGPL-3.0, PHP/SuiteCRM/ElasticSearch, ~441 stars. **Focus**: talent skills inventory, employee relationship tracking, recruitment, onboarding, and native mobile apps. **AI-native**: MCP/A2A-native with AI agents for HR processes. **Best for**: organizations wanting skills-centric talent tracking with AI agent integration.
 
-- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
+- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
   **MIT-licensed, multi-tenant HRMS**—one deployment serves many companies ("workspaces"). **Payroll**: **24 built-in country packs** (India, US, UK in depth) plus a generic engine making **119 countries selectable**. **Isolation**: every database query scoped to the caller's workspace by the repository layer; per-workspace KMS keys. **Deployment**: Terraform provisions AWS (VPC, RDS, KMS, SES, ECS Fargate) in one command. **Best for**: organizations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage and visible security engineering.
 
 
@@ -159,7 +159,7 @@ Star the repo if you find it useful!
 
 - **IceHrm's Elastic License 2.0 is not OSI-approved**: Source is public, but commercial terms restrict resale and hosted service use . Verify compatibility before embedding.
 
-- **Frappe HR is the most active project**: ~9,000 GitHub stars, commits in the past week, GPL-3.0 . Self-hosted free; Frappe Cloud from $5/month . Horilla is the broadest free module set but a younger project with a smaller community .
+- **Frappe HR is the most active project**: ~9,000 GitHub_Stars, commits in the past week, GPL-3.0 . Self-hosted free; Frappe Cloud from $5/month . Horilla is the broadest free module set but a younger project with a smaller community .
 
 
 
