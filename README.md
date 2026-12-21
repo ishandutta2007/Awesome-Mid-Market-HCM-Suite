@@ -1,6 +1,14 @@
-# Awesome-Mid-Market-HCM-Suite
+![Awesome Mid-Market HCM Suite](assets/banner.svg)
 
-## Top Mid-Market HCM Suite Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-Mid-Market-HCM-Suite
+
+## 🌟 Top Mid-Market HCM Suite Ecosystem
 
 
 
@@ -40,119 +48,58 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The global Human Capital Management (HCM) software market is estimated at **$42 billion to $49.3 billion in 2026**, growing at a steady **8.6%–10.4% CAGR**. Market structure is **concentrated at the enterprise top end** (dominated by ADP, UKG, Workday, SAP, and Oracle) while remaining **moderately fragmented in the mid-market and SMB layers**, where specialized and modern unified platforms compete fiercely.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[ADP Workforce Now](https://www.adp.com/)**  
+| Platform | Focus & Highlights | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ADP Workforce Now](https://www.adp.com/)** | Mid-market HCM with payroll, tax filing, HR records, benefits administration, and time & attendance. | ~$23–$30 PEPM (estimated); 10%–20% implementation fee | 0-day trial (no free tier or self-serve trial; guided live/self-guided demo only) | ~$19B+ annual revenue (ADP) |
+| **[TriNet](https://www.trinet.com/)** | PEO and ASO services with co-employment, payroll/tax administration, benefits, and workers' comp. | ~$100–$160 PEPM (estimated PEO admin fee) | 0-day trial (no free tier or trial; sales consultation & demo only) | ~$4.94B annual revenue (FY25) |
+| **[UKG Ready](https://www.ukg.com/)** | HCM with strong time, attendance, and union-rule handling for complex shift requirements. | ~$20–$33 PEPM (estimated); 20%–40% implementation fee | 0-day trial (no free tier or self-serve trial; guided live demo only) | ~$4.7B–$5.0B annual revenue (UKG) |
+| **[Paycom](https://www.paycom.com/)** | Single-database HCM where payroll, tax, and HR share one record; dedicated specialist included. | ~$12–$18 PEPM (standalone payroll) / ~$25–$36 PEPM (full HCM) | 0-day trial (no free tier or trial; custom sales demo only) | ~$2.0B+ annual revenue run-rate |
+| **[Paylocity](https://www.paylocity.com/)** | Modular HCM for payroll, workforce management, and benefits with 3%–5% annual escalation clauses. | ~$22–$32+ PEPM (estimated); ~$39/mo base fee + 10%–20% setup | 0-day trial (no free tier or trial; customized sales demo only) | $1.77B annual revenue (FY26) |
+| **[Rippling](https://www.rippling.com/)** | Unified HR, IT, and finance platform; runs payroll in 90 seconds with automated tax filings. | $8/user/month + $40/month base fee | 0-day public trial (no free tier; up to 6 months free for eligible venture-backed startups) | $16.8B valuation (~$1B+ ARR) |
+| **[Gusto](https://gusto.com/)** | Payroll and HR for SMBs with unlimited payroll runs and automated tax filings/payments. | $49/month base + $6/person/month (Solo/Simple plan) | Free setup & onboarding indefinitely; billing starts only when you run your first payroll | $9.3B valuation (~$1B+ TTM revenue) |
+| **[Paycor](https://www.paycor.com/)** | Mid-market HCM with unlimited payroll runs, dynamic org charts, and talent management. | ~$99–$199/month base + $4–$12+ PEPM (estimated) | 0-day trial (no free tier or self-serve trial; live demo & tour only) | $4.1B acquisition value (~$746M pre-acquisition revenue) |
+| **[HiBob](https://www.hibob.com/)** | Modern HCM platform focused on employee experience, payroll integrations, and people analytics. | ~$8–$15 PEPM (core) / ~$16–$25 PEPM (full suite, estimated) | 0-day trial (no free tier or trial; customized sales demo only) | $3.2B valuation (~$400M ARR) |
+| **[BambooHR](https://www.bamboohr.com/)** | HR platform with payroll add-on, benefits administration (15% bundle discount), and flexible pay schedules. | $10/employee/month (Core) or $250/mo flat for ≤25 employees | 7-day free trial (no credit card required; no permanent free tier) | $1.9B valuation (~$358M ARR) |
 
-  Mid-market HCM with payroll, tax filing, HR records, benefits administration, and time and attendance. Quote-based pricing; implementation fees typically 10–30% of annualized value.
 
 
+## 🛠️ Open-Source GitHub Projects
 
-- **[Paylocity](https://www.paylocity.com/)**  
+- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  **HR inside a full ERP**—LGPL-3.0, Python/PostgreSQL. **Community edition includes**: Employees, Recruitment, Time Off, and appraisals. **Critical limitation**: **Payroll and Appraisals are Enterprise-only**—pure Community deployment is limited to records, recruitment, and leave. **Best for**: businesses already running or planning to run Odoo for operations—accepting Enterprise licensing for payroll.
 
-  Per-employee-per-month pricing with modules for payroll, HR, workforce management, and benefits. Buyers with 200–500 employees commonly see total PEPM rates in the mid-teens to low-twenties; annual escalation clauses of 3–5% are typical.
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **The most active open-source HR and payroll project**—~9,300+ GitHub stars, GPL-3.0, active commits. **Modules**: employee lifecycle, onboarding, leave and attendance with geolocation check-in, expense claims with multi-level approvals, performance management with goals/KRAs, **native payroll with salary structures and income tax slabs**, and accounting integration via ERPNext. **Mobile app** for leaves, check-ins, and employee profiles. **Pricing**: self-hosted free; **Frappe Cloud from $5/month** for a single site on shared servers. **Best for**: organizations wanting the deepest open-source HR/payroll feature set with ERPNext accounting integration—accepting Frappe Framework operations.
 
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  **Professional open-source time-tracking**—MIT, PHP/Symfony/Twig, ~5,100+ stars. **Coverage**: multi-user timesheets, project/activity tracking, overtime & break rules, and invoicing exports. **Best for**: organizations needing dedicated open-source time & attendance tracking alongside existing HR/payroll.
 
+- **[TimeOff Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+  **Lightweight absence & leave management**—MIT, Node.js/Express. **Coverage**: vacation, sick leave, custom time-off policies, team calendar views, and approval workflows. **Best for**: SMBs wanting a clean, self-hosted leave tracker without full ERP overhead.
 
-- **[Paycom](https://www.paycom.com/)**  
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+  **Broadest free module set**—LGPL-2.1, Django stack, **nine modules included in every plan**: employees, recruitment, onboarding, attendance, leave, **payroll**, performance, assets, and helpdesk. **Self-hosting**: free forever if you run it, with Docker install. **Managed cloud**: $7/user/month. **Performance**: full appraisal module with goals and KPIs. **Trade-off**: younger project with a smaller community than OrangeHRM or Frappe; verify payroll depth for your country. **Best for**: growing teams wanting broad HR functionality for free on a modern Python stack.
 
-  Single-database HCM where payroll, tax, and HR share one record. Quote-based pricing; dedicated specialist included at no additional cost.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  **Battle-tested, globally recognized open-source HR platform**—GPL-2.0, PHP/Symfony/MySQL, ~1,165+ GitHub stars. **Core coverage**: employee records, time tracking, leave administration, and reporting. **Starter edition**: "completely free and open-source HR software" for employee management. **Trade-offs**: free Starter is narrower than Frappe or Horilla; Advanced features are paid. **No SSO/SCIM**—requires reverse-proxy or LDAP integration. **Best for**: small and mid-sized organizations wanting a stable, simple employee database and leave system with a commercial company behind it.
 
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+  **Lightweight self-hosted HR tool**—Elastic License 2.0 (source-available), PHP/MySQL, ~742 stars. **Coverage**: employee directory, time card attendance, document management, basic payroll. **Licensing caveat**: Elastic License 2.0—source is public, but commercial terms restrict resale and hosted service use. **No SSO/SCIM**. **Best for**: teams fine with a restricted license wanting a straightforward HR tool.
 
+- **[Sentrifugo](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+  **Feature-rich HRMS**—GPL-3.0, PHP/Zend/MySQL, ~544 stars. **Coverage**: appraisal management, candidate background checks, exit interviews, time off, leave policies. **Critical limitation**: **no commits since July 2021**—project is effectively unmaintained. **Best for**: organizations evaluating legacy deployments; **not recommended for new projects**.
 
-- **[Paycor](https://www.paycor.com/)**  
+- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
+  **"CRM reinvented for HR"**—AGPL-3.0, PHP/SuiteCRM/ElasticSearch, ~441 stars. **Focus**: talent skills inventory, employee relationship tracking, recruitment, onboarding, and native mobile apps. **AI-native**: MCP/A2A-native with AI agents for HR processes. **Best for**: organizations wanting skills-centric talent tracking with AI agent integration.
 
-  Mid-market HCM with unlimited payroll runs, HR functionality, and dynamic org charts. Positioned for organizations wanting unlimited payroll runs without per-run fees.
-
-
-
-- **[UKG Ready](https://www.ukg.com/)**  
-
-  HCM with strong time, attendance, and union-rule handling. Frequent choice for agencies with complex shift and collective-bargaining requirements.
-
-
-
-- **[BambooHR](https://www.bamboohr.com/)**  
-
-  HR platform with payroll as an add-on. Core at $10/employee/month; Pro at $17; Elite at $25. Payroll add-on includes direct deposit, flexible pay schedules, federal and state tax filing. 15% bundle discount when combining Payroll and Benefits Administration.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  Unified HR, IT, and finance platform. Starting at $8/user/month plus a $40/month base fee. Runs payroll in 90 seconds; automatically calculates and files federal, state, and local taxes.
-
-
-
-- **[HiBob](https://www.hibob.com/)**  
-
-  Modern HCM platform with employee experience focus, payroll integrations, and people analytics. Positioned for mid-market companies wanting a modern alternative to legacy suites.
-
-
-
-- **[Gusto](https://gusto.com/)**  
-
-  Payroll and HR for SMBs. Simple plan at $0/month + $6/person/month; Plus adds expenses and workforce cost reports. Every plan includes unlimited payroll runs and tax filings/payments.
-
-
-
-- **[TriNet](https://www.trinet.com/)**  
-
-  PEO and ASO services with flat per-employee-per-month admin fees. PEO includes co-employment, payroll/tax administration, HR expertise, benefits administration, and workers' comp.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Frappe HR](https://github.com/frappe/hrms)**  
-
-  **The most active open-source HR and payroll project**—~9,000 GitHub stars, GPL-3.0, commits in the past week . **Modules**: employee lifecycle, onboarding, leave and attendance with geolocation check-in, expense claims with multi-level approvals, performance management with goals/KRAs, **native payroll with salary structures and income tax slabs**, and accounting integration via ERPNext . **Mobile app** for leaves, check-ins, and employee profiles . **Pricing**: self-hosted free; **Frappe Cloud from $5/month** for a single site on shared servers . **Best for**: organizations wanting the deepest open-source HR/payroll feature set with ERPNext accounting integration—accepting Frappe Framework operations.
-
-
-
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)**  
-
-  **Broadest free module set**—LGPL-2.1, Django stack, **nine modules included in every plan**: employees, recruitment, onboarding, attendance, leave, **payroll**, performance, assets, and helpdesk . **Self-hosting**: free forever if you run it, with Docker install . **Managed cloud**: $7/user/month . **Performance**: full appraisal module with goals and KPIs . **Trade-off**: younger project with a smaller community than OrangeHRM or Frappe; verify payroll depth for your country . **Best for**: growing teams wanting broad HR functionality for free on a modern Python stack.
-
-
-
-- **[Odoo HR](https://github.com/odoo/odoo)**  
-
-  **HR inside a full ERP**—LGPL-3.0, Python/PostgreSQL . **Community edition includes**: Employees, Recruitment, Time Off, and appraisals . **Critical limitation**: **Payroll and Appraisals are Enterprise-only**—pure Community deployment is limited to records, recruitment, and leave . **Best for**: businesses already running or planning to run Odoo for operations—accepting Enterprise licensing for payroll.
-
-
-
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)**  
-
-  **Battle-tested, globally recognized open-source HR platform**—GPL-2.0, PHP/Symfony/MySQL, 1,165 GitHub stars . **Core coverage**: employee records, time tracking, leave administration, and reporting . **Starter edition**: "completely free and open-source HR software" for employee management . **Trade-offs**: free Starter is narrower than Frappe or Horilla; Advanced features are paid . **No SSO/SCIM**—requires reverse-proxy or LDAP integration . **Best for**: small and mid-sized organizations wanting a stable, simple employee database and leave system with a commercial company behind it .
-
-
-
-- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)**  
-
-  **MIT-licensed, multi-tenant HRMS**—one deployment serves many companies ("workspaces") . **Payroll**: **24 built-in country packs** (India, US, UK in depth) plus a generic engine making **119 countries selectable** . **Isolation**: every database query scoped to the caller's workspace by the repository layer; per-workspace KMS keys . **Deployment**: Terraform provisions AWS (VPC, RDS, KMS, SES, ECS Fargate) in one command . **Best for**: organizations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage and visible security engineering.
-
-
-
-- **[IceHrm](https://github.com/gamonoid/icehrm)**  
-
-  **Lightweight self-hosted HR tool**—Elastic License 2.0 (source-available), PHP/MySQL, 742 stars . **Coverage**: employee directory, time card attendance, document management, basic payroll . **Licensing caveat**: Elastic License 2.0—source is public, but commercial terms restrict resale and hosted service use . **No SSO/SCIM** . **Best for**: teams fine with a restricted license wanting a straightforward HR tool.
-
-
-
-- **[Sentrifugo](https://github.com/sapplica/sentrifugo)**  
-
-  **Feature-rich HRMS**—GPL-3.0, PHP/Zend/MySQL, 544 stars . **Coverage**: appraisal management, candidate background checks, exit interviews, time off, leave policies . **Critical limitation**: **no commits since July 2021**—project is effectively unmaintained . **Best for**: organizations evaluating legacy deployments; **not recommended for new projects**.
-
-
-
-- **[MintHCM](https://github.com/minthcm/minthcm)**  
-
-  **"CRM reinvented for HR"**—AGPL-3.0, PHP/SuiteCRM/ElasticSearch, 441 stars . **Focus**: talent skills inventory, employee relationship tracking, recruitment, onboarding, and native mobile apps . **AI-native**: MCP/A2A-native with AI agents for HR processes . **Best for**: organizations wanting skills-centric talent tracking with AI agent integration.
+- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
+  **MIT-licensed, multi-tenant HRMS**—one deployment serves many companies ("workspaces"). **Payroll**: **24 built-in country packs** (India, US, UK in depth) plus a generic engine making **119 countries selectable**. **Isolation**: every database query scoped to the caller's workspace by the repository layer; per-workspace KMS keys. **Deployment**: Terraform provisions AWS (VPC, RDS, KMS, SES, ECS Fargate) in one command. **Best for**: organizations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage and visible security engineering.
 
 
 
@@ -219,6 +166,21 @@ Star the repo if you find it useful!
 ---
 
 
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mid-Market-HCM-Suite&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mid-Market-HCM-Suite&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Mid-Market-HCM-Suite**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or pricing updates
+- 📢 **Sharing** it with your HR, Ops, or engineering network
+
+☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
 
 **Made for HR leaders, operations managers, and developers evaluating mid-market HCM and self-hosted HRMS infrastructure.**  
 
